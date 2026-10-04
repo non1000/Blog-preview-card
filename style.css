@@ -9,6 +9,7 @@ body{
     justify-content: center;
     height: 100vh;
     font-family: Figtree;
+    flex-direction: column;
 }
 .main-card{
     background-color: hsl(0, 0%, 100%);
@@ -33,6 +34,9 @@ img{
 }
 h2{
     font-weight: 800;
+    color: hsl(0, 0%, 7%);
+}
+h2:hover{
     color: hsl(47, 88%, 63%);
 }
 .description{
@@ -47,4 +51,19 @@ h2{
 }
 .avatar{
     width: 30px;
+}
+.attribution{
+    margin-top: 10px;
+}
+
+@media (max-width: 375px){
+    .main-card{
+        width: 17rem;
+    }
+    .illustration{
+        width: 272px;
+        height: 201px;
+        object-fit: cover;
+        object-position: 10% 50%;
+    }
 }
