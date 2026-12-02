@@ -56,14 +56,27 @@ h2:hover{
     margin-top: 10px;
 }
 
-@media (max-width: 375px){
+@media (max-width: 600px){
     .main-card{
         width: 17rem;
+        border-radius: 15px;
+    }
+    .date{
+        font-size: 14px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    .description{
+        font-size: 14px;
     }
     .illustration{
         width: 272px;
         height: 201px;
         object-fit: cover;
         object-position: 10% 50%;
+    }
+    footer{
+        font-size: 10px;
     }
 }
